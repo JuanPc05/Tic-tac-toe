@@ -35,6 +35,17 @@ Clases para manejar el estado del tablero, comprobación de ganador y alternanci
 ### **Interacción / Controladores**: 
 Clases o listeners que conectan la UI con la lógica (p. ej. `ActionListener` para botones).
 
+### Usaremos la documentacion JavaDoc:
+
+`Esto significa que usaremos comentarios del tipo /** que java interpreta como comentarios especiales para crear documentacion`
+
+Dentro de JavaDoc cada etiqueta tiene un significado
+
+`@param` → describe un parámetro del método/constructor
+
+`@return` → describe lo que devuelve un método
+
+`@throws` → describe excepciones que puede lanzar
 ## Imports sugeridos (Java)
 ```java
 import javax.swing.*;
